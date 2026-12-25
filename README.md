@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Sneha Singh! 👋
 
-<!--
-**sneha-singh-dev/sneha-singh-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Engineering Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm a second-year Computer Engineering student passionate about technology, software development, and cybersecurity.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👩‍💻 About Me
+- 🎓 Studying Computer Engineering
+- 💻 Interested in Python, C++, and Web Development
+- 🔐 Exploring Cybersecurity
+- 🚀 Building practical projects and learning new technologies
+- 🌱 Focused on improving my problem-solving and development skills
+
+### 🛠️ Technical Skills
+- Python
+- C++
+- HTML & CSS
+- Flask
+- SQL
+- Cybersecurity Fundamentals
+
+### 📌 Featured Project
+**MailSecure** – An Email Authentication Checker that checks SPF, DKIM, and DMARC records.
+
+### 🎯 Current Goals
+- Improve programming skills
+- Build real-world projects
+- Learn Data Structures and Algorithms
+- Grow as a software developer
+
+---
+
+*Learning every day. Building step by step.*
